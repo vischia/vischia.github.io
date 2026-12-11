@@ -8,6 +8,7 @@ Full list of publications available via my [ORCID ID](https://orcid.org/0000-000
 
 # Latest preprints
 
+- L. Pepa et al. (Carlo Gulizia, P.V.), "Geometry-conditioned differentiable surrogate with adjoint Monte Carlo sampling for scintillator detector co-design", [2611.30580](https://arxiv.org/abs/2611.30580)
 - A. De Vita, Abhishek, T. Dorigo, P. Vischia, "Exploring the Limits of High-Energy Proton-Pion Separation in Granular Calorimeters", submitted to EPJC [2608.19064](https://arxiv.org/abs/2608.19064)
 - D. Lanchares, L. Mornas, L. Toffolatti, P. Vischia, "Co-design of ground-based gravitational wave detector networks", submitted to Classical and Quantum Gravity, [2607.27254](https://arxiv.org/abs/2607.27254)
 - T. Dorigo, P. Vischia, et al., "On the Codesign of Scientific Experiments and Industrial Systems", submitted to JHEP, [2603.26613](https://arxiv.org/abs/2603.26613)
